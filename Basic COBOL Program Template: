@@ -1,0 +1,21 @@
+IDENTIFICATION DIVISION.
+PROGRAM-ID. program-name.
+
+ENVIRONMENT DIVISION.
+INPUT-OUTPUT SECTION.
+FILE-CONTROL.
+     SELECT file-name ASSIGN TO filename.
+
+DATA DIVISION.
+FILE SECTION.
+FD file-name.
+01 record-name.
+   05 field-1 PIC X(10).
+
+WORKING-STORAGE SECTION.
+01 variable-name PIC X(20).
+
+PROCEDURE DIVISION.
+paragraph-name.
+    DISPLAY "Hello World".
+    STOP RUN.
