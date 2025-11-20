@@ -1,0 +1,10 @@
+*********************************
+*    Working-Storage Section    *
+*********************************
+
+WORKING-STORAGE SECTION.
+01 WS-VARIABLE PIC X(20) VALUE "INITIAL VALUE".
+01 WS-NUMBER PIC 9(5) VALUE 12345.
+01 WS-GROUP.
+    05 WS-NAME PIC X(20).
+    05 WS-ID PIC 9(5).
