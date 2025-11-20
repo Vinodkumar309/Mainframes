@@ -1,3 +1,7 @@
+***********************************
+*   Basic COBOL Program Template  *
+***********************************
+
 IDENTIFICATION DIVISION.
 PROGRAM-ID. program-name.
 
